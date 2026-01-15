@@ -1,0 +1,12 @@
+# ncc
+target/
+vendor/
+
+# phpunit
+.phpunit.result.cache
+
+# phpstorm
+.idea/
+
+# vscode
+.vscode/

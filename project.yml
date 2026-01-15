@@ -1,0 +1,28 @@
+source: src
+default_build: release
+update_source: nosial/fslib@n64
+assembly:
+  name: fslib
+  package: net.nosial.fslib
+  version: 1.0.0
+  organization: 'Nosial'
+  copyright: 'Copyright 2022-2026 Nosial - All rights reserved.'
+  description: 'fslib is a library for working with the filesystem'
+repository:
+  name: n64
+  type: github
+  host: git.n64.cc
+  ssl: true
+dependencies:
+  net.nosial.loglib2: nosial/loglib2@github
+build_configurations:
+  -
+    name: debug
+    output: 'target/debug/${ASSEMBLY.PACKAGE}.ncc'
+    type: ncc
+    definitions:
+      DEBUG: true
+  -
+    name: release
+    output: 'target/release/${ASSEMBLY.PACKAGE}.ncc'
+    type: ncc
