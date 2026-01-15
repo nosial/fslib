@@ -1,10 +1,8 @@
 <?php
 
-namespace fslib\Tests\Objects;
+namespace fslib\Objects;
 
 use PHPUnit\Framework\TestCase;
-use fslib\Objects\DirectoryInfo;
-use fslib\Objects\FileInfo;
 use fslib\IO;
 
 class DirectoryInfoTest extends TestCase

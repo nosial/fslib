@@ -1,6 +1,6 @@
 <?php
 
-namespace fslib\Tests\Objects;
+namespace fslib\Objects;
 
 use PHPUnit\Framework\TestCase;
 use fslib\Objects\DiskInfo;

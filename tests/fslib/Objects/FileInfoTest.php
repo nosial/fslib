@@ -1,12 +1,11 @@
 <?php
 
-namespace fslib\Tests\Objects;
+namespace fslib\Objects;
 
 use PHPUnit\Framework\TestCase;
 use fslib\Objects\FileInfo;
 use fslib\Objects\DirectoryInfo;
 use fslib\IO;
-use fslib\IOException;
 
 class FileInfoTest extends TestCase
 {

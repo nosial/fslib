@@ -1,9 +1,8 @@
 <?php
 
-namespace fslib\Tests;
+namespace fslib;
 
 use PHPUnit\Framework\TestCase;
-use fslib\IOException;
 
 class IOExceptionTest extends TestCase
 {

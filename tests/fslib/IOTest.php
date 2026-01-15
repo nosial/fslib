@@ -1,10 +1,8 @@
 <?php
 
-namespace fslib\Tests;
+namespace fslib;
 
 use PHPUnit\Framework\TestCase;
-use fslib\IO;
-use fslib\IOException;
 
 class IOTest extends TestCase
 {
