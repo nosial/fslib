@@ -4,7 +4,7 @@ update_source: nosial/fslib@n64
 assembly:
   name: fslib
   package: net.nosial.fslib
-  version: 1.0.0
+  version: 1.0.1
   organization: 'Nosial'
   copyright: 'Copyright 2022-2026 Nosial - All rights reserved.'
   description: 'fslib is a library for working with the filesystem'

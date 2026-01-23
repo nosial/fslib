@@ -538,7 +538,7 @@
 
             if (!self::isWritable($destDir))
             {
-                throw new IOException($destination, "Destination directory is not writable");
+                throw new IOException($destDir, "Destination directory is not writable");
             }
 
             // Check if destination exists
@@ -638,14 +638,14 @@
 
             if (!self::isWritable($destDir))
             {
-                throw new IOException($destination, "Destination directory is not writable");
+                throw new IOException($destDir, "Destination directory is not writable");
             }
 
             // Check if source parent is writable (needed for move)
             $sourceDir = dirname($source);
             if (!self::isWritable($sourceDir))
             {
-                throw new IOException($source, "Source parent directory is not writable");
+                throw new IOException($sourceDir, "Source parent directory is not writable");
             }
 
             if (self::exists($destination))
